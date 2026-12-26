@@ -1,0 +1,352 @@
+[
+  {
+    "_id": {
+      "$oid": "0000000000000000000003e9"
+    },
+    "customerName": "ООО «Строймонтаж»",
+    "customerAddress": "Минск, ул. Промышленная, 12",
+    "customerPhone": "+375 29 111-22-33",
+    "contractNumber": "ПР-2026-001",
+    "contractDate": "2026-01-10",
+    "productId": {
+      "$oid": "000000000000000000000001"
+    },
+    "plannedQuantity": 100
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003ea"
+    },
+    "customerName": "ОАО «Механический завод»",
+    "customerAddress": "Могилёв, ул. Заводская, 8",
+    "customerPhone": "+375 29 222-33-44",
+    "contractNumber": "ПР-2026-002",
+    "contractDate": "2026-02-10",
+    "productId": {
+      "$oid": "000000000000000000000002"
+    },
+    "plannedQuantity": 120
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003eb"
+    },
+    "customerName": "ООО «Техсервис»",
+    "customerAddress": "Гомель, ул. Техническая, 5",
+    "customerPhone": "+375 29 333-44-55",
+    "contractNumber": "ПР-2026-003",
+    "contractDate": "2026-03-10",
+    "productId": {
+      "$oid": "000000000000000000000003"
+    },
+    "plannedQuantity": 140
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003ec"
+    },
+    "customerName": "ОАО «Энергострой»",
+    "customerAddress": "Витебск, ул. Энергетиков, 16",
+    "customerPhone": "+375 29 444-55-66",
+    "contractNumber": "ПР-2026-004",
+    "contractDate": "2026-04-10",
+    "productId": {
+      "$oid": "000000000000000000000004"
+    },
+    "plannedQuantity": 160
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003ed"
+    },
+    "customerName": "ООО «Промснаб»",
+    "customerAddress": "Брест, ул. Индустриальная, 3",
+    "customerPhone": "+375 29 555-66-77",
+    "contractNumber": "ПР-2026-005",
+    "contractDate": "2026-05-10",
+    "productId": {
+      "$oid": "000000000000000000000005"
+    },
+    "plannedQuantity": 180
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003ee"
+    },
+    "customerName": "ООО «Строймонтаж»",
+    "customerAddress": "Минск, ул. Промышленная, 12",
+    "customerPhone": "+375 29 111-22-33",
+    "contractNumber": "ПР-2026-006",
+    "contractDate": "2026-06-10",
+    "productId": {
+      "$oid": "000000000000000000000006"
+    },
+    "plannedQuantity": 200
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003ef"
+    },
+    "customerName": "ОАО «Механический завод»",
+    "customerAddress": "Могилёв, ул. Заводская, 8",
+    "customerPhone": "+375 29 222-33-44",
+    "contractNumber": "ПР-2026-007",
+    "contractDate": "2026-01-10",
+    "productId": {
+      "$oid": "000000000000000000000007"
+    },
+    "plannedQuantity": 220
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003f0"
+    },
+    "customerName": "ООО «Техсервис»",
+    "customerAddress": "Гомель, ул. Техническая, 5",
+    "customerPhone": "+375 29 333-44-55",
+    "contractNumber": "ПР-2026-008",
+    "contractDate": "2026-02-10",
+    "productId": {
+      "$oid": "000000000000000000000008"
+    },
+    "plannedQuantity": 240
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003f1"
+    },
+    "customerName": "ОАО «Энергострой»",
+    "customerAddress": "Витебск, ул. Энергетиков, 16",
+    "customerPhone": "+375 29 444-55-66",
+    "contractNumber": "ПР-2026-009",
+    "contractDate": "2026-03-10",
+    "productId": {
+      "$oid": "000000000000000000000009"
+    },
+    "plannedQuantity": 260
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003f2"
+    },
+    "customerName": "ООО «Промснаб»",
+    "customerAddress": "Брест, ул. Индустриальная, 3",
+    "customerPhone": "+375 29 555-66-77",
+    "contractNumber": "ПР-2026-010",
+    "contractDate": "2026-04-10",
+    "productId": {
+      "$oid": "00000000000000000000000a"
+    },
+    "plannedQuantity": 280
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003f3"
+    },
+    "customerName": "ООО «Строймонтаж»",
+    "customerAddress": "Минск, ул. Промышленная, 12",
+    "customerPhone": "+375 29 111-22-33",
+    "contractNumber": "ПР-2026-011",
+    "contractDate": "2026-05-10",
+    "productId": {
+      "$oid": "000000000000000000000001"
+    },
+    "plannedQuantity": 300
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003f4"
+    },
+    "customerName": "ОАО «Механический завод»",
+    "customerAddress": "Могилёв, ул. Заводская, 8",
+    "customerPhone": "+375 29 222-33-44",
+    "contractNumber": "ПР-2026-012",
+    "contractDate": "2026-06-10",
+    "productId": {
+      "$oid": "000000000000000000000002"
+    },
+    "plannedQuantity": 320
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003f5"
+    },
+    "customerName": "ООО «Техсервис»",
+    "customerAddress": "Гомель, ул. Техническая, 5",
+    "customerPhone": "+375 29 333-44-55",
+    "contractNumber": "ПР-2026-013",
+    "contractDate": "2026-01-10",
+    "productId": {
+      "$oid": "000000000000000000000003"
+    },
+    "plannedQuantity": 340
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003f6"
+    },
+    "customerName": "ОАО «Энергострой»",
+    "customerAddress": "Витебск, ул. Энергетиков, 16",
+    "customerPhone": "+375 29 444-55-66",
+    "contractNumber": "ПР-2026-014",
+    "contractDate": "2026-02-10",
+    "productId": {
+      "$oid": "000000000000000000000004"
+    },
+    "plannedQuantity": 360
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003f7"
+    },
+    "customerName": "ООО «Промснаб»",
+    "customerAddress": "Брест, ул. Индустриальная, 3",
+    "customerPhone": "+375 29 555-66-77",
+    "contractNumber": "ПР-2026-015",
+    "contractDate": "2026-03-10",
+    "productId": {
+      "$oid": "000000000000000000000005"
+    },
+    "plannedQuantity": 380
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003f8"
+    },
+    "customerName": "ООО «Строймонтаж»",
+    "customerAddress": "Минск, ул. Промышленная, 12",
+    "customerPhone": "+375 29 111-22-33",
+    "contractNumber": "ПР-2026-016",
+    "contractDate": "2026-04-10",
+    "productId": {
+      "$oid": "000000000000000000000006"
+    },
+    "plannedQuantity": 400
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003f9"
+    },
+    "customerName": "ОАО «Механический завод»",
+    "customerAddress": "Могилёв, ул. Заводская, 8",
+    "customerPhone": "+375 29 222-33-44",
+    "contractNumber": "ПР-2026-017",
+    "contractDate": "2026-05-10",
+    "productId": {
+      "$oid": "000000000000000000000007"
+    },
+    "plannedQuantity": 420
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003fa"
+    },
+    "customerName": "ООО «Техсервис»",
+    "customerAddress": "Гомель, ул. Техническая, 5",
+    "customerPhone": "+375 29 333-44-55",
+    "contractNumber": "ПР-2026-018",
+    "contractDate": "2026-06-10",
+    "productId": {
+      "$oid": "000000000000000000000008"
+    },
+    "plannedQuantity": 440
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003fb"
+    },
+    "customerName": "ОАО «Энергострой»",
+    "customerAddress": "Витебск, ул. Энергетиков, 16",
+    "customerPhone": "+375 29 444-55-66",
+    "contractNumber": "ПР-2026-019",
+    "contractDate": "2026-01-10",
+    "productId": {
+      "$oid": "000000000000000000000009"
+    },
+    "plannedQuantity": 460
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003fc"
+    },
+    "customerName": "ООО «Промснаб»",
+    "customerAddress": "Брест, ул. Индустриальная, 3",
+    "customerPhone": "+375 29 555-66-77",
+    "contractNumber": "ПР-2026-020",
+    "contractDate": "2026-02-10",
+    "productId": {
+      "$oid": "00000000000000000000000a"
+    },
+    "plannedQuantity": 480
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003fd"
+    },
+    "customerName": "ООО «Строймонтаж»",
+    "customerAddress": "Минск, ул. Промышленная, 12",
+    "customerPhone": "+375 29 111-22-33",
+    "contractNumber": "ПР-2026-021",
+    "contractDate": "2026-03-10",
+    "productId": {
+      "$oid": "000000000000000000000001"
+    },
+    "plannedQuantity": 500
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003fe"
+    },
+    "customerName": "ОАО «Механический завод»",
+    "customerAddress": "Могилёв, ул. Заводская, 8",
+    "customerPhone": "+375 29 222-33-44",
+    "contractNumber": "ПР-2026-022",
+    "contractDate": "2026-04-10",
+    "productId": {
+      "$oid": "000000000000000000000002"
+    },
+    "plannedQuantity": 520
+  },
+  {
+    "_id": {
+      "$oid": "0000000000000000000003ff"
+    },
+    "customerName": "ООО «Техсервис»",
+    "customerAddress": "Гомель, ул. Техническая, 5",
+    "customerPhone": "+375 29 333-44-55",
+    "contractNumber": "ПР-2026-023",
+    "contractDate": "2026-05-10",
+    "productId": {
+      "$oid": "000000000000000000000003"
+    },
+    "plannedQuantity": 540
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000400"
+    },
+    "customerName": "ОАО «Энергострой»",
+    "customerAddress": "Витебск, ул. Энергетиков, 16",
+    "customerPhone": "+375 29 444-55-66",
+    "contractNumber": "ПР-2026-024",
+    "contractDate": "2026-06-10",
+    "productId": {
+      "$oid": "000000000000000000000004"
+    },
+    "plannedQuantity": 560
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000401"
+    },
+    "customerName": "ООО «Промснаб»",
+    "customerAddress": "Брест, ул. Индустриальная, 3",
+    "customerPhone": "+375 29 555-66-77",
+    "contractNumber": "ПР-2026-025",
+    "contractDate": "2026-01-10",
+    "productId": {
+      "$oid": "000000000000000000000005"
+    },
+    "plannedQuantity": 580
+  }
+]
